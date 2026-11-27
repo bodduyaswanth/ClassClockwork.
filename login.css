@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #111827, #4338ca);
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    background: #4f46e5;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #20243a;
+    margin-top: 15px;
+    font-size: 25px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+h2 {
+    margin-top: 35px;
+    color: #20243a;
+}
+
+.description {
+    color: #888;
+    margin-top: 7px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #4f46e5;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+#errorMessage {
+    color: red;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.demo {
+    background: #f3f4ff;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #444;
+}
+
+.demo p {
+    margin-top: 7px;
+}
+
+footer {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
